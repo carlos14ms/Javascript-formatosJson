@@ -1,0 +1,13 @@
+{
+    "nombre": "Carlos Mira",
+    "edad":21,
+    "esEstudiante":true,
+    "direccion":{
+        "Calle": "Calle 81 A # 95  89",
+        "Ciudad":"Metrallo"
+    },
+    "Telefonos": [
+        "305677647",
+        "3067773562"
+    ]
+}
